@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan breeze:install:*)",
+      "Bash(mkdir:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(php artisan migrate:fresh:*)",
+      "Bash(php artisan route:list:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(php artisan db:seed:*)",
+      "Bash(php artisan serve:*)",
+      "Bash(curl:*)",
+      "Bash(php artisan migrate:status:*)",
+      "Bash(php artisan tinker:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
